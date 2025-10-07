@@ -5,7 +5,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 // ROute dasar
 app.get('/', (req, res) => {
-    res.send('Halo dari !');
+    res.send('Halo aku linaaacumel !');
 });
 // Contoh route tambahan 
 app.get('/api/data', (req, res) => {
@@ -16,3 +16,4 @@ app.listen(PORT, () => {
     console.log(`Server berjalan di http://localhost:${PORT}`);
 
 })
+
